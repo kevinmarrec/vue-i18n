@@ -16,7 +16,7 @@ jobs:
       !startsWith(github.event.head_commit.message, 'chore: release')
     steps:
       - name: Setup Bun
-        uses: kevinmarrec/workflows/setup-bun@4b265935a36f7fb1cb292e1de1615c9098a0436c # main
+        uses: kevinmarrec/workflows/setup-bun@642a45a8b27adc87b09882cf0932b1c2a2137a29 # main
 
       - name: Lint
         run: bun run lint
