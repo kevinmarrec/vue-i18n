@@ -8,7 +8,7 @@ on:
 jobs:
   release:
     name: Release
-    uses: kevinmarrec/workflows/.github/workflows/release.yml@642a45a8b27adc87b09882cf0932b1c2a2137a29 # main
+    uses: kevinmarrec/workflows/.github/workflows/release.yml@9a71565d757fe9f2b4db017a32882b113cbb06f2 # main
     with:
       publish: true
       workflow-cleanup: ci.yml
