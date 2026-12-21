@@ -83,7 +83,7 @@ export async function createInstance(options: ResolvedOptions): Promise<VueI18nI
         const rules = parts.length > 2
           ? [0, 1, 2]
           : [1, 0, 1] // (no apple | one apple | many apples) VS (car | cars)
-        message = parts[rules[clamped]]
+        message = parts[rules[clamped]!]!
       }
 
       return message.replace(INTERPOLATION_RE, (_, p1) => String(values[p1] ?? ''))

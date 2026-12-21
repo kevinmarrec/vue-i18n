@@ -8,8 +8,8 @@ const ROOT_RE = /^\/(?=[?#]|$)/
 function resolveMessages(input: DefineI18nOptions['messages'] = {}): ResolvedLocaleMessages {
   const output: ResolvedLocaleMessages = {}
 
-  for (const key in input) {
-    output[key.match(LOCALE_KEY_RE)?.[1] ?? key] = input[key]
+  for (const [key, value] of Object.entries(input)) {
+    output[key.match(LOCALE_KEY_RE)?.[1] ?? key] = value
   }
 
   return output
@@ -25,7 +25,7 @@ export function defineI18n(options: DefineI18nOptions = {}): I18n {
     locales,
     defaultLocale,
     extractLocale: (pathname) => {
-      const [, segment, ...rest] = pathname.split('/')
+      const [, segment = '', ...rest] = pathname.split('/')
 
       return segment !== defaultLocale && locales.includes(segment)
         ? { locale: segment, pathname: `/${rest.join('/')}` }
@@ -44,7 +44,7 @@ export function defineI18n(options: DefineI18nOptions = {}): I18n {
         : [navigator.language]
 
       // Each tag is tried in full (`fr-CA`) before its language subtag (`fr`), in preference order.
-      const candidates = preferred.flatMap(tag => [tag, tag.split('-')[0]])
+      const candidates = preferred.flatMap(tag => [tag, tag.split('-')[0]!])
 
       return candidates.find(candidate => locales.includes(candidate)) ?? defaultLocale
     },
