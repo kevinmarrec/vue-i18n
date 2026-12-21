@@ -5,7 +5,7 @@
     "": {
       "name": "@kevinmarrec/vue-i18n",
       "devDependencies": {
-        "@kevinmarrec/eslint-config": "^1.30.0",
+        "@kevinmarrec/eslint-config": "^1.33.0",
         "@kevinmarrec/tsconfig": "^1.33.0",
         "@types/bun": "^1.5.0",
         "@vitest/coverage-v8": "^5.1.2",
@@ -117,7 +117,7 @@
 
     "@jridgewell/trace-mapping": ["@jridgewell/trace-mapping@0.3.31", "", { "dependencies": { "@jridgewell/resolve-uri": "^3.1.0", "@jridgewell/sourcemap-codec": "^1.4.14" } }, "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw=="],
 
-    "@kevinmarrec/eslint-config": ["@kevinmarrec/eslint-config@1.30.0", "", { "dependencies": { "@antfu/eslint-config": "^10.0.0", "@unocss/eslint-plugin": "^66.13.0", "defu": "^6.1.7", "eslint-flat-config-utils": "^3.2.0", "eslint-plugin-format": "^2.0.1", "eslint-plugin-vuejs-accessibility": "^2.6.3", "tinyglobby": "^0.2.17" }, "peerDependencies": { "eslint": ">=9.20.0" } }, "sha512-fIONWhhv5aJ/hcejrccYzHarVsxgaPyE/TSvOULy4YCKploP6tkrhEnA28HJD7x2XMLWSrFmFOY8qL4l/YIP2Q=="],
+    "@kevinmarrec/eslint-config": ["@kevinmarrec/eslint-config@1.33.0", "", { "dependencies": { "@antfu/eslint-config": "^10.0.0", "@unocss/eslint-plugin": "^66.14.0", "defu": "^6.1.7", "eslint-flat-config-utils": "^3.2.0", "eslint-plugin-format": "^2.0.1", "eslint-plugin-vuejs-accessibility": "^2.6.3", "tinyglobby": "^0.2.17" }, "peerDependencies": { "eslint": ">=9.20.0" } }, "sha512-Dywhz35xsGMy5rzYCi/v4BwTD9uy6CQQz5Yrf79g4h3ykbazOXuBoy2BpM2oi3hh5lIM06S5JV2t+dI0Zipmsg=="],
 
     "@kevinmarrec/tsconfig": ["@kevinmarrec/tsconfig@1.33.0", "", {}, "sha512-HOt9z9+OqoHCettZDXzCjmd0tayfNfrvy9Yc1GTuA53XjnG48ZHok21g/rRfKxg+1Rtz0ngr0dBoxkZ5l/tbjQ=="],
 
